@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Dashboard</title>
+
+<style>
+
+/* BODY WITH BG4 */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.5)),
+        url("/static/bg4.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff7a18;
+}
+
+.logout-btn {
+    padding: 8px 16px;
+    background: #ff7a18;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.logout-btn:hover {
+    background: #e66a0f;
+}
+
+/* CENTER */
+.dashboard-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 85vh;
+}
+
+/* GLASS CARD */
+.dashboard-container {
+    width: 420px;
+    padding: 30px;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(20px);
+
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+
+    text-align: center;
+    color: white;
+}
+
+/* TITLE */
+.dashboard-container h2 {
+    margin-bottom: 25px;
+}
+
+/* SUBJECT LIST */
+.subjects {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* SUBJECT BUTTON */
+.subject-card {
+    display: block;
+    padding: 15px;
+    border-radius: 10px;
+
+    background: rgba(255,255,255,0.2);
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+
+    transition: 0.3s;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* HOVER EFFECT */
+.subject-card:hover {
+    background: #ff7a18;
+    color: white;
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 5px 20px rgba(255,122,24,0.6);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">OnlineExamMaker</div>
+    <a href="/logout" class="logout-btn">Logout</a>
+</div>
+
+<!-- CENTER -->
+<div class="dashboard-wrapper">
+
+    <div class="dashboard-container">
+        <h2>📚 Student Dashboard</h2>
+
+        <div class="subjects">
+
+            <a href="/exam/dbms" class="subject-card">💾 DBMS</a>
+            <a href="/exam/dsa" class="subject-card">🧠 DSA</a>
+            <a href="/exam/os" class="subject-card">💻 OS</a>
+            <a href="/exam/cn" class="subject-card">🌐 CN</a>
+            <a href="/exam/oops" class="subject-card">📦 OOPS</a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,401 @@
+# 🎓 Online Examination System
+
+A web-based Online Examination System built using **Flask** and **MongoDB** that allows administrators to create and manage exams while enabling students to register, take exams, and view their results online.
+
+---
+
+## 📌 Features
+
+### 👨‍🎓 Student Module
+- Student Registration & Login
+- Google OAuth Login
+- Student Dashboard
+- Subject-wise Online Exams
+- Instant Score Calculation
+- View Exam Results
+
+### 👨‍💼 Admin Module
+- Secure Admin Login
+- Admin Dashboard
+- Create Exams
+- Add Questions
+- Delete Questions
+- Manage Questions
+- Manage Students
+- View Student Results
+- Download Student Reports (CSV)
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- HTML5
+- CSS3
+- Bootstrap
+- JavaScript
+
+### Backend
+- Python
+- Flask
+
+### Database
+- MongoDB
+
+### Authentication
+- Email & Password
+- Google OAuth (Flask-Dance)
+
+---
+
+## 📂 Project Structure
+
+```
+online_exam_system/
+│
+├── static/
+│   ├── css/
+│   ├── js/
+│   └── images/
+│
+├── templates/
+│   ├── index.html
+│   ├── login.html
+│   ├── register.html
+│   ├── student_dashboard.html
+│   ├── admin_dashboard.html
+│   ├── create_exam.html
+│   ├── exam.html
+│   ├── result.html
+│   └── ...
+│
+├── app.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+---
+
+## 🚀 Installation
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/yourusername/online-examination-system.git
+cd online-examination-system
+```
+
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 3. Activate Virtual Environment
+
+#### Windows
+
+```bash
+venv\Scripts\activate
+```
+
+#### Linux / macOS
+
+```bash
+source venv/bin/activate
+```
+
+### 4. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+Or install manually
+
+```bash
+pip install flask
+pip install pymongo
+pip install flask-dance
+pip install requests
+pip install oauthlib
+```
+
+### 5. Configure MongoDB
+
+Ensure MongoDB Server is running locally.
+
+Default Connection:
+
+```
+mongodb://localhost:27017/
+```
+
+Database Name:
+
+```
+online_exam
+```
+
+### 6. Run the Application
+
+```bash
+python app.py
+```
+
+Open your browser:
+
+```
+http://127.0.0.1:5000
+```
+
+---
+
+## 👤 Admin Login
+
+```
+Email:
+admin@gmail.com
+
+Password:
+admin123
+```
+
+---
+
+## 📸 Screenshots
+
+You can add screenshots of:
+
+- Home Page
+- Student Login
+- Student Dashboard
+- Admin Dashboard
+- Create Exam
+- Manage Questions
+- Online Exam
+- Result Page
+
+---
+
+## 📦 Dependencies
+
+- Flask
+- Flask-Dance
+- PyMongo
+- Requests
+- OAuthlib
+
+---
+
+## 🚀 Future Enhancements
+
+- Password Hashing
+- JWT Authentication
+- Email Notifications
+- Exam Timer
+- Randomized Questions
+- Negative Marking
+- Leaderboard
+- Certificate Generation
+- Docker Support
+- Cloud Deployment
+
+---
+
+
+B.Tech CSE (Artificial Intelligence & Machine Learning)
+
+SRM University-AP
+
+
+---
+
+## 📜 License
+
+This project is developed for educational and learning purposes.
+
+pip install python-dotenv
+
+pip install flask pymongo
+
+pip install flask-dance
+
+db.questions.deleteMany({})
+
+db.questions.insertMany([
+
+/* ================= DSA ================= */
+{
+  subject: "dsa",
+  question: "What is a stack?",
+  a: "LIFO",
+  b: "FIFO",
+  c: "Tree",
+  d: "Graph",
+  correct: "a",
+  marks: 10
+},
+{
+  subject: "dsa",
+  question: "Which structure uses FIFO?",
+  a: "Stack",
+  b: "Queue",
+  c: "Tree",
+  d: "Graph",
+  correct: "b",
+  marks: 10
+},
+{
+  subject: "dsa",
+  question: "Which is a linear data structure?",
+  a: "Tree",
+  b: "Graph",
+  c: "Array",
+  d: "Heap",
+  correct: "c",
+  marks: 10
+},
+{
+  subject: "dsa",
+  question: "Binary search works on?",
+  a: "Sorted array",
+  b: "Unsorted array",
+  c: "Linked list",
+  d: "Graph",
+  correct: "a",
+  marks: 10
+},
+
+/* ================= DBMS ================= */
+{
+  subject: "dbms",
+  question: "What does DBMS stand for?",
+  a: "Database Management System",
+  b: "Data Backup Management System",
+  c: "Database Monitoring System",
+  d: "Data Base Model System",
+  correct: "a",
+  marks: 10
+},
+{
+  subject: "dbms",
+  question: "Primary key is?",
+  a: "Unique identifier",
+  b: "Duplicate value",
+  c: "Optional field",
+  d: "Foreign key",
+  correct: "a",
+  marks: 10
+},
+{
+  subject: "dbms",
+  question: "SQL stands for?",
+  a: "Structured Query Language",
+  b: "Simple Query Language",
+  c: "System Query Language",
+  d: "Sequential Query Language",
+  correct: "a",
+  marks: 10
+},
+
+/* ================= OS ================= */
+{
+  subject: "os",
+  question: "What is OS?",
+  a: "Operating System",
+  b: "Output System",
+  c: "Open Software",
+  d: "Operating Service",
+  correct: "a",
+  marks: 10
+},
+{
+  subject: "os",
+  question: "Which is a scheduling algorithm?",
+  a: "FCFS",
+  b: "DFS",
+  c: "BFS",
+  d: "Binary Search",
+  correct: "a",
+  marks: 10
+},
+{
+  subject: "os",
+  question: "Process is?",
+  a: "Program in execution",
+  b: "File",
+  c: "Hardware",
+  d: "Memory",
+  correct: "a",
+  marks: 10
+},
+
+/* ================= CN ================= */
+{
+  subject: "cn",
+  question: "What does HTTP stand for?",
+  a: "HyperText Transfer Protocol",
+  b: "High Transfer Protocol",
+  c: "Hyper Transfer Text Protocol",
+  d: "Host Transfer Protocol",
+  correct: "a",
+  marks: 10
+},
+{
+  subject: "cn",
+  question: "Which layer handles routing?",
+  a: "Network Layer",
+  b: "Transport Layer",
+  c: "Application Layer",
+  d: "Data Link Layer",
+  correct: "a",
+  marks: 10
+},
+{
+  subject: "cn",
+  question: "IP address is?",
+  a: "Unique device identifier",
+  b: "File",
+  c: "Protocol",
+  d: "Port",
+  correct: "a",
+  marks: 10
+},
+
+/* ================= OOPS ================= */
+{
+  subject: "oops",
+  question: "OOP stands for?",
+  a: "Object Oriented Programming",
+  b: "Only Object Program",
+  c: "Open Programming",
+  d: "None",
+  correct: "a",
+  marks: 10
+},
+{
+  subject: "oops",
+  question: "Which is a feature of OOP?",
+  a: "Encapsulation",
+  b: "Compilation",
+  c: "Linking",
+  d: "Execution",
+  correct: "a",
+  marks: 10
+},
+{
+  subject: "oops",
+  question: "Inheritance means?",
+  a: "Reusing code",
+  b: "Deleting code",
+  c: "Writing new code",
+  d: "None",
+  correct: "a",
+  marks: 10
+}
+
+])
+
+db.questions.find().count()

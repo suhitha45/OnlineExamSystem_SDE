@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Create Exam</title>
+<link rel="stylesheet" href="/static/admin.css">
+</head>
+
+<body>
+
+{% include 'navbar.html' %}
+
+<div class="container">
+
+<h2>Create Exam Question</h2>
+
+<form method="POST" class="form-box">
+
+<label>Subject</label>
+<input type="text" name="subject" required>
+
+<label>Question</label>
+<textarea name="question" required></textarea>
+
+<div class="row">
+<input type="text" name="a" placeholder="Option A" required>
+<input type="text" name="b" placeholder="Option B" required>
+</div>
+
+<div class="row">
+<input type="text" name="c" placeholder="Option C" required>
+<input type="text" name="d" placeholder="Option D" required>
+</div>
+
+<label>Correct Answer (a/b/c/d)</label>
+<input type="text" name="answer" required>
+
+<button type="submit" class="btn">Add Question</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

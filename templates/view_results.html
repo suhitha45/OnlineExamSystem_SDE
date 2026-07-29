@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>View Results</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #eef2f3, #dfe9f3);
+}
+
+/* NAVBAR */
+.navbar {
+    background: #1f2d3d;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    color: #fff;
+    margin: 0;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #ff7a18;
+}
+
+/* CONTAINER */
+.container {
+    width: 80%;
+    margin: 40px auto;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* TITLE */
+.card h2 {
+    margin-bottom: 20px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    background: #ff7a18;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* HOVER */
+tr:hover {
+    background: #f9f9f9;
+}
+
+/* STUDENT BLOCK */
+.student-block {
+    margin-bottom: 40px;
+}
+
+/* SUMMARY */
+.summary {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* DOWNLOAD BUTTON */
+.download-btn {
+    margin-top: 10px;
+    display: inline-block;
+    padding: 8px 15px;
+    background: #28a745;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.download-btn:hover {
+    background: #218838;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h2>Online Exam - Admin</h2>
+    <div class="nav-links">
+        <a href="/admin_dashboard">Dashboard</a>
+        <a href="/manage_questions">Questions</a>
+        <a href="/logout">Logout</a>
+    </div>
+</div>
+
+<!-- MAIN -->
+<div class="container">
+
+<div class="card">
+<h2>📊 Student Results</h2>
+
+{% for student in data %}
+<div class="student-block">
+
+<h3>👤 {{ student.student }}</h3>
+
+<table>
+<tr>
+    <th>Subject</th>
+    <th>Score</th>
+    <th>Percentage</th>
+</tr>
+
+{% for sub in student.subjects %}
+<tr>
+    <td>{{ sub.subject }}</td>
+    <td>{{ sub.score }}</td>
+    <td>{{ sub.percentage }}%</td>
+</tr>
+{% endfor %}
+</table>
+
+<div class="summary">
+    Total: {{ student.total }} |
+    Average: {{ student.average }}% |
+    Grade: {{ student.grade }}
+</div>
+
+<a href="/download_report/{{ student.student }}" class="download-btn">
+    ⬇ Download Report
+</a>
+
+</div>
+{% endfor %}
+
+</div>
+</div>
+
+</body>
+</html>

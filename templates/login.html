@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<link rel="stylesheet" href="/static/style.css">
+
+<style>
+/* BACKGROUND */
+.login-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.5)),
+        url("/static/bg3.jpeg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* LOGIN BOX */
+.login-container {
+    width: 380px;
+    padding: 35px;
+
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+
+    text-align: center;
+}
+
+/* TITLE */
+.login-container h2 {
+    margin-bottom: 20px;
+}
+
+/* INPUTS */
+.login-container input,
+.login-container select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+/* BUTTONS */
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+
+    background: #ff7a18;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+.login-btn:hover {
+    background: #e66a0f;
+}
+
+/* BUTTON GROUP */
+.btn-group {
+    margin-top: 10px;
+}
+
+/* BACK BUTTON */
+.back-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+
+    background: #ccc;
+    color: black;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.back-btn:hover {
+    background: #bbb;
+}
+
+.register-link {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.register-link p {
+    margin: 5px 0;
+    color: #555;
+}
+
+.register-btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #28a745;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.register-btn:hover {
+    background: #218838;
+}
+</style>
+</head>
+
+<body class="login-page">
+
+<div class="login-container">
+  <h2>Login</h2>
+
+  <form method="POST">
+
+    <input type="email" name="email" placeholder="Email" required>
+
+    <input type="password" name="password" placeholder="Password" required>
+
+    <select name="role" required>
+      <option value="">Select Role</option>
+      <option value="student">Student</option>
+      <option value="admin">Admin</option>
+    </select>
+
+    <button type="submit" class="login-btn">Login</button>
+    <div class="social-login">
+
+    <a href="/google_login" class="social-btn google">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg">
+        <span>Continue with Google</span>
+    </a>
+    <div class="register-link">
+    <p>New user?</p>
+    <a href="/register" class="register-btn">Create Account</a>
+</div>
+</div>
+  </form>
+
+  <a href="/" class="back-btn">Back</a>
+
+</div>
+
+</body>
+</html>
+
+

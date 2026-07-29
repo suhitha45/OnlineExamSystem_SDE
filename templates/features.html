@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Features</title>
+    <link rel="stylesheet" href="/static/landing.css">
+
+    <style>
+/* RESET */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* PAGE BACKGROUND */
+.features-page {
+    min-height: 100vh;
+    background: linear-gradient(to right, #eef2f3, #dfe9f3);
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff7a18;
+}
+
+/* NAV LINKS */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+}
+
+.nav-links li {
+    display: inline;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #ff7a18;
+}
+
+/* BUTTONS */
+.auth-buttons a {
+    margin-left: 10px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.login-btn {
+    border: 1px solid #ff7a18;
+    color: #ff7a18;
+}
+
+.signup-btn {
+    background: #ff7a18;
+    color: white;
+}
+
+.signup-btn:hover {
+    background: #e66a0f;
+}
+
+/* TITLE */
+.features-title {
+    text-align: center;
+    font-size: 36px;
+    font-weight: bold;
+    margin: 50px 0;
+    color: #222;
+}
+
+/* GRID */
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px 40px;
+}
+
+/* CARD */
+.feature-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* HOVER */
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* TOP ORANGE LINE */
+.feature-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 100%;
+    background: linear-gradient(to right, #ff7a18, #ffb347);
+}
+
+/* ICON */
+.feature-icon {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* TEXT */
+.feature-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.feature-card p {
+    font-size: 14px;
+    color: #555;
+}
+    </style>
+</head>
+
+<body class="features-page">
+
+<!-- ✅ NAVBAR (FIXED) -->
+<nav class="navbar">
+    <div class="logo">OnlineExamMaker</div>
+
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/features">Features</a></li>
+        <li><a href="/about">About Us</a></li>
+        <li><a href="/support">Support</a></li>
+    </ul>
+
+</nav>
+
+<!-- ✅ TITLE -->
+<h2 class="features-title">✨ Our Features</h2>
+
+<!-- ✅ CARDS -->
+<div class="features-container">
+
+    <div class="feature-card">
+        <div class="feature-icon">🎯</div>
+        <h3>Secure Exams</h3>
+        <p>Conduct reliable online tests with zero hassle.</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">🔐</div>
+        <h3>Secure Online Exams</h3>
+        <p>High security with real-time monitoring.</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">🚫</div>
+        <h3>Anti-Cheating System</h3>
+        <p>Smart tracking prevents malpractice.</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>Instant Results</h3>
+        <p>Automatic evaluation instantly.</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">📊</div>
+        <h3>Performance Analytics</h3>
+        <p>Track student progress with insights.</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">🛠️</div>
+        <h3>Admin Dashboard</h3>
+        <p>Manage exams, students, and questions easily.</p>
+    </div>
+
+</div>
+
+</body>
+</html>

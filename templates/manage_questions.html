@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Manage Questions</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: linear-gradient(to right, #eef2f3, #dfe9f3);
+}
+
+/* NAVBAR FULL WIDTH */
+.navbar {
+    width: 100%;
+    background: #1e293b;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.navbar h2 {
+    margin: 0;
+    color: #ff7a18;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+/* MAIN CONTAINER CENTER */
+.container {
+    width: 80%;
+    margin: 40px auto;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background: #ff7a18;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+    background: #ff4d4d;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* ADD BUTTON */
+.add-btn {
+    display: inline-block;
+    background: #28a745;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h2>Online Exam</h2>
+    <div class="nav-links">
+        <a href="/admin_dashboard">Dashboard</a>
+        <a href="/manage_students">Students</a>
+        <a href="/create_exam">Exams</a>
+        <a href="/manage_questions">Questions</a>
+        <a href="/view_results">Results</a>
+    </div>
+</div>
+
+<!-- CONTENT -->
+<div class="container">
+
+<div class="card">
+
+<h2>Manage Questions</h2>
+
+<a href="/add_question" class="add-btn">+ Add Question</a>
+
+<table>
+<tr>
+    <th>Subject</th>
+    <th>Question</th>
+    <th>Action</th>
+</tr>
+
+{% for q in data %}
+<tr>
+    <td>{{ q.subject }}</td>
+    <td>{{ q.question }}</td>
+    <td>
+        <a href="/delete_question/{{ q._id }}" class="delete-btn">Delete</a>
+    </td>
+</tr>
+{% endfor %}
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>

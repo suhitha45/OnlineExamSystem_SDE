@@ -1,0 +1,117 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff7a18;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #ff7a18;
+}
+
+/* AUTH BUTTONS */
+.auth-buttons a {
+    margin-left: 10px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.login-btn {
+    border: 1px solid #ff7a18;
+    color: #ff7a18;
+}
+
+.signup-btn {
+    background: #ff7a18;
+    color: white;
+}
+
+.signup-btn:hover {
+    background: #e66a0f;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+
+    /* 🔥 FULL BACKGROUND IMAGE */
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("/static/bg2.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+}
+
+/* TEXT */
+.hero-text h1 {
+    font-size: 30px;
+    color: #ddd;
+}
+
+.hero-text h2 {
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+.highlight {
+    color: #ff7a18;
+}
+
+.hero-text p {
+    max-width: 500px;
+    color: #ccc;
+    margin-top: 15px;
+}
+
+/* BUTTON */
+.cta-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: #ff7a18;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: #e66a0f;
+}

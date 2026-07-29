@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us</title>
+    <link rel="stylesheet" href="/static/landing.css">
+
+    <style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #eef2f3, #dfe9f3);
+}
+
+/* NAVBAR (same as features) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff7a18;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+}
+
+.nav-links a:hover {
+    color: #ff7a18;
+}
+
+.auth-buttons a {
+    margin-left: 10px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.login-btn {
+    border: 1px solid #ff7a18;
+    color: #ff7a18;
+}
+
+.signup-btn {
+    background: #ff7a18;
+    color: white;
+}
+
+/* CONTENT */
+.about-container {
+    max-width: 900px;
+    margin: 60px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.about-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.section {
+    margin-bottom: 25px;
+}
+
+.section h3 {
+    color: #ff7a18;
+}
+
+.section p {
+    color: #555;
+    line-height: 1.6;
+}
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">OnlineExamMaker</div>
+
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/features">Features</a></li>
+        <li><a href="/about">About Us</a></li>
+        <li><a href="/support">Support</a></li>
+    </ul>
+
+</nav>
+
+<!-- CONTENT -->
+<div class="about-container">
+
+    <h2 class="about-title">About SRM University AP</h2>
+
+    <div class="section">
+        <h3>🎯 Our Vision</h3>
+        <p>To revolutionize digital education through smart examination systems and modern technology.</p>
+    </div>
+
+    <div class="section">
+        <h3>🚀 Our Mission</h3>
+        <p>Provide secure, scalable, and student-friendly platforms for conducting online exams efficiently.</p>
+    </div>
+
+    <div class="section">
+        <h3>🏫 About the University</h3>
+        <p>SRM University AP is a leading institution focused on innovation, research, and academic excellence. 
+        Our goal is to empower students with modern skills and world-class education.</p>
+    </div>
+
+    <div class="section">
+        <h3>💡 About This Project</h3>
+        <p>This Online Examination System is designed to conduct exams digitally with security, automation, and analytics. 
+        It helps institutions reduce paperwork and improve transparency.</p>
+    </div>
+
+</div>
+
+</body>
+</html>

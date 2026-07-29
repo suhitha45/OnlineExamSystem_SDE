@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/admin.css">
+
+<div class="container">
+<h2>Add Question</h2>
+
+<form method="post">
+
+<select name="subject">
+<option>DBMS</option>
+<option>DSA</option>
+<option>OS</option>
+<option>CN</option>
+<option>OOPS</option>
+</select>
+
+<input name="question" placeholder="Enter Question">
+
+<input name="a" placeholder="Option A">
+<input name="b" placeholder="Option B">
+<input name="c" placeholder="Option C">
+<input name="d" placeholder="Option D">
+
+<select name="correct">
+<option value="a">A</option>
+<option value="b">B</option>
+<option value="c">C</option>
+<option value="d">D</option>
+</select>
+
+<button>Add Question</button>
+
+</form>
+
+<button class="back-btn" onclick="window.location.href='/admin_dashboard'">Back</button>
+</div>
+
+{% endblock %}

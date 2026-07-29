@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: url('/static/bg1.jpg') no-repeat center center/cover;
+}
+
+/* DARK OVERLAY */
+.overlay {
+    height: 100vh;
+    background: rgba(0,0,0,0.6);
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    margin-top: 10px;
+}
+
+.tagline {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.buttons a {
+    background: #3498db;
+    padding: 10px 20px;
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.links {
+    margin-top: 20px;
+}
+
+.links a {
+    margin: 0 10px;
+    color: #ddd;
+}
